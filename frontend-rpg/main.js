@@ -15,12 +15,12 @@ function createWindow() {
     });
 
     if (isDev) {
-        win.loadURL('http://localhost:3000');
+        win.loadURL('http://localhost:3333');
         win.webContents.openDevTools();
     } else {
         // In production, we assume the Next.js server is started separately or we load a build
         // Typically for "running on backend", we still might point to a local port
-        win.loadURL('http://localhost:3000');
+        win.loadURL('http://localhost:3333');
     }
 }
 
